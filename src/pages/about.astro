@@ -1,6 +1,7 @@
 ---
 import AboutHeroImage from '../assets/pixel_arpit.png';
 import Layout from '../layouts/BlogPost.astro';
+import { Image } from 'astro:assets';
 ---
 
 <Layout
@@ -8,6 +9,19 @@ import Layout from '../layouts/BlogPost.astro';
 	description="blah blah blah"
 	pubDate={new Date('August 08 2021')}
 	heroImage={AboutHeroImage}
+	
 >
 	<p> Some story will be cooked for this ...</p>
 </Layout>
+<!-- <Image src={AboutHeroImage} width={300} height={300} alt="About me" />
+<style>
+  /* Target the hero image rendered by the layout */
+  img[src*="pixel"] {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+  }
+</style> -->
+
+
+<!-- # 	 -->
